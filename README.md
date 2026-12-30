@@ -1,6 +1,12 @@
 # 储能电池数字孪生
 
+![Battery Line Twin](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/battery-line-twin/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/battery-line-twin/)** · [发布版本](https://github.com/wenjun-uni/battery-line-twin/releases)
+
 在浏览器里沿着储能电池生产线，查看设备、工艺流程和电芯内部结构。
+
+![Battery Line Twin · 示例画面](showcase/preview.png)
 
 ## 选择视图
 
@@ -25,3 +31,11 @@ python3 -m http.server 8080 --bind 127.0.0.1
 ## 使用边界
 
 场景由代码生成。设备读数、工艺参数与运行状态用于交互演示，没有连接工厂控制器，不能用于生产调度或设备操作。
+
+## 相关项目
+
+[Nexus Energy](https://github.com/wenjun-uni/nexus-energy) · [Stellar Steel](https://github.com/wenjun-uni/stellar-steel) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。
