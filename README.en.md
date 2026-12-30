@@ -2,7 +2,7 @@
 
 ![Battery Line Twin](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/battery-line-twin/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/battery-line-twin/)** · [Releases](https://github.com/wenjun-uni/battery-line-twin/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/battery-line-twin/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/battery-line-twin/)** · [Releases](https://github.com/wenjun-uni/battery-line-twin/releases)
 
 Explore a 314 Ah prismatic cell, inspect a production line and compare two cell chemistries in a browser. The scenes use simulated equipment and readings for illustration.
 

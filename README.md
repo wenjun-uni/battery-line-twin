@@ -2,7 +2,7 @@
 
 ![Battery Line Twin](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/battery-line-twin/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/battery-line-twin/)** · [发布版本](https://github.com/wenjun-uni/battery-line-twin/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/battery-line-twin/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/battery-line-twin/)** · [发布版本](https://github.com/wenjun-uni/battery-line-twin/releases)
 
 在浏览器里沿着储能电池生产线，查看设备、工艺流程和电芯内部结构。
 
